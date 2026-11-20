@@ -94,6 +94,11 @@ const buildOrderSchema = (extra = {}, schemaOptions = {}) => {
         type: Boolean,
         default: false,
       },
+       // NEW FILED PRODUCT NAME
+      product_name: {
+        type: String,
+        default: '',
+      },
       ...extra,
     },
     { timestamps: true, ...schemaOptions }
