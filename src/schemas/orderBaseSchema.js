@@ -105,11 +105,11 @@ const buildOrderSchema = (extra = {}, schemaOptions = {}) => {
       },
       sub_total: {
         type: Number,
-        required: true,
+        default:0,
       },
       outstanding_balance: {
         type: Number,
-        required: true,
+        default:0,
       },
       ...extra,
     },
