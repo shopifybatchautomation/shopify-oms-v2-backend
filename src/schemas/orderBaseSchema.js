@@ -99,6 +99,18 @@ const buildOrderSchema = (extra = {}, schemaOptions = {}) => {
         type: String,
         default: '',
       },
+       is_partial_paid: {
+        type: Boolean,
+        default: false,
+      },
+      sub_total: {
+        type: Number,
+        required: true,
+      },
+      outstanding_balance: {
+        type: Number,
+        required: true,
+      },
       ...extra,
     },
     { timestamps: true, ...schemaOptions }
